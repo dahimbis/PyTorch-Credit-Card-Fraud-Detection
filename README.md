@@ -1,6 +1,6 @@
 # 🧠 PyTorch Credit Card Fraud Detection
 
-A deep learning project using **PyTorch** to detect fraudulent credit card transactions on the real-world **Kaggle Credit Card Fraud Dataset**.  
+A deep learning project using **PyTorch** to detect fraudulent credit card transactions on the real-world **Credit Card Fraud Dataset**.  
 This model demonstrates end-to-end machine learning from data preprocessing and visualization to model training, evaluation, and prediction on real transaction samples.
 
 ---
